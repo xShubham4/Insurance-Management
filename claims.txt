@@ -1,0 +1,7 @@
+Insurance Claims
+
+Claim ID: CLM001
+Customer ID: CUST101
+Claim Type: Hospitalization
+Claim Amount: 25000
+Claim Status: Pending

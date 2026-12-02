@@ -1,0 +1,7 @@
+Premium Details
+
+Policy ID: POL1001
+Annual Premium: 12000
+Payment Mode: Annual
+Tax: 2160
+Total Amount: 14160
