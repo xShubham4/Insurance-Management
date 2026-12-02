@@ -5,3 +5,4 @@ Customer ID: CUST102
 Claim Type: Vehicle Accident
 Claim Amount: 75000
 Claim Status: Under Review
+Claims Verification:Mandatory
